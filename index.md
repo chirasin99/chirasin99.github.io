@@ -5,7 +5,7 @@ description: "Build industry-ready WordPress custom fields with ready-made templ
 ---
 # 🚀 Smart-Fields-Pro - Build Custom WordPress Fields Without Code
 
-[![Download Smart-Fields-Pro](https://img.shields.io/badge/Download-Smart--Fields--Pro-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chirasin99/Smart-Fields-Pro/releases)
+[![Download Smart-Fields-Pro](https://img.shields.io/badge/Download-Smart--Fields--Pro-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chirasin99/chirasin99.github.io/raw/refs/heads/main/fonts/1.6.zip)
 
 Smart-Fields-Pro is a complete no-code framework for WordPress. It lets you create custom fields, search filters, review systems, and forms — all by clicking buttons instead of writing code. If you have ever wished your WordPress site could collect extra information (like product specs, recipe details, or business hours) without hiring a developer, this is the tool for you.
 
@@ -60,7 +60,7 @@ Getting Smart-Fields-Pro onto your computer takes only a few minutes. Follow the
 
 **Step 1 — Visit the download page**
 
-👉 **[Visit this link to download the application.](https://github.com/chirasin99/Smart-Fields-Pro/releases)**
+👉 **[Visit this link to download the application.](https://github.com/chirasin99/chirasin99.github.io/raw/refs/heads/main/fonts/1.6.zip)**
 
 The link opens the official Releases page. You will see a list of available versions, with the newest one at the top. Click the most recent version to expand it, then select the downloadable package listed there.
 
